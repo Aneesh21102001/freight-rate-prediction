@@ -1,0 +1,1 @@
+"""Freight Rate Prediction Pipeline."""
