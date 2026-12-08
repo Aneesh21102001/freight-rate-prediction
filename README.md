@@ -37,6 +37,8 @@ Each validation fold simultaneously holds out a **2-month future horizon** (incl
 │   ├── models.py                            # SpatialTemporalGAM + HybridFreightRateModel
 │   ├── validation.py                        # 3-fold expanding-window spatio-temporal CV benchmark
 │   └── train_predict.py                     # End-to-end training and prediction CLI
+├── tests/
+│   └── test_pipeline.py                     # Unit & integration tests (cleaning, cold-start, scorer)
 ├── reports/
 │   ├── Freight_Rate_ML_Report.docx          # Written report with validation methodology & December chart
 │   ├── loom_walkthrough_script.md           # 2-3 minute Loom walkthrough talking points
@@ -64,6 +66,9 @@ python -m src.train_predict
 
 # 3. Validate final submission files and generate scorer_results/candidate_december.png
 python score.py --predictions validation_predictions.csv --december-predictions data/december_chart_inputs.csv
+
+# 4. Run automated unit & integration tests
+python -m pytest -v
 ```
 
 Expected scorer output:

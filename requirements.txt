@@ -6,3 +6,4 @@ lightgbm>=4.5.0
 xgboost>=2.1.0
 matplotlib>=3.9.0
 python-docx>=1.1.0
+pytest>=8.0.0
