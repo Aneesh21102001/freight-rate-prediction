@@ -1,6 +1,6 @@
 # Freight Rate Prediction Solution
 
-End-to-end machine learning pipeline for the Spotter Machine Learning Engineer assessment, predicting truckload freight rates (`posted_rate`) across future horizons (Nov–Dec 2025) and unseen cold-start cities.
+End-to-end machine learning pipeline predicting truckload freight rates (`posted_rate`) across future horizons (Nov–Dec 2025) and unseen cold-start cities.
 
 ## Key Results (3-Fold Expanding-Window Spatio-Temporal CV)
 
